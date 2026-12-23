@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Invocados")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6930ed61f3493d096b2311cc874a2f5119678046")]
 [assembly: System.Reflection.AssemblyProductAttribute("Invocados")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Invocados")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

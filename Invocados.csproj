@@ -10,7 +10,13 @@
 
 	<!-- References -->
 	<ItemGroup>
-		
+	  <Folder Include="Core\" />
+	  <Folder Include="UI\" />
+	  <Folder Include="Projectiles\Profiles\" />
+	  <Folder Include="Projectiles\" />
+	  <Folder Include="Players\" />
+	  <Folder Include="Skills\Finch\" />
+	  <Folder Include="Systems\" />
 	</ItemGroup>
 
 </Project>
